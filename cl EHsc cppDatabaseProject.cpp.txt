@@ -1,0 +1,3 @@
+cl /EHsc cppDatabaseProject.cpp
+
+cppDatabaseProject.exe
